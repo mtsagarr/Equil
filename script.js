@@ -1,4 +1,3 @@
-// Basic front-end logic for the Equil airdrop landing page.
 // NOTE: This file uses simulated testnet transaction fetching logic as a placeholder.
 // Replace `fetchTestnetTxCount` with actual Monad block explorer / RPC calls on production.
 
